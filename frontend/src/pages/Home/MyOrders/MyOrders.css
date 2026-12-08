@@ -1,291 +1,356 @@
+/* ==============================
+   MY ORDERS PAGE
+================================ */
 
 .my-orders {
-  max-width: 1000px;
-  margin: 40px auto;
-  padding: 20px;
+  width: 90%;
+  max-width: 1150px;
+  margin: 50px auto 80px;
+  min-height: 60vh;
+  font-family: inherit;
 }
 
-.my-orders h1 {
-  text-align: center;
+.my-orders > h1 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #262626;
   margin-bottom: 30px;
-  color: #333;
+  position: relative;
+  padding-bottom: 14px;
 }
+
+.my-orders > h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 65px;
+  height: 4px;
+  border-radius: 10px;
+  background: tomato;
+}
+
+/* ==============================
+   ORDERS LIST
+================================ */
 
 .my-orders-list {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
 }
+
+/* ==============================
+   ORDER CARD
+================================ */
 
 .my-order-card {
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  padding: 25px;
-  background: #fff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 16px;
+  padding: 25px 28px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.045);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
 }
 
-/* Order Header */
+.my-order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+  border-color: #ffd1c8;
+}
+
+/* ==============================
+   ORDER HEADER
+================================ */
+
 .my-order-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 15px;
-  flex-wrap: wrap;
-  border-bottom: 1px solid #eee;
-  padding-bottom: 15px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0f0f0;
 }
 
 .my-order-header p {
-  margin: 0;
-  font-size: 14px;
-  word-break: break-word;
-}
-
-/* Order Status */
-.order-status {
-  background: #fff3e8;
-  color: #e67e22;
-  padding: 7px 14px;
-  border-radius: 20px;
+  color: #555555;
   font-size: 13px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.my-order-header strong {
+  color: #252525;
+}
+
+/* ==============================
+   ORDER STATUS
+================================ */
+
+.order-status {
+  background: #fff3ed;
+  color: #e85b35;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
   font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid #ffdfd3;
 }
 
-/* Order Items */
+/* ==============================
+   FOOD ITEMS
+================================ */
+
 .my-order-items {
-  padding: 15px 0;
-}
-
-.my-order-items p {
-  color: #555;
-  margin: 8px 0;
+  padding: 12px 0;
 }
 
 .my-order-food-item {
-  padding: 12px 0;
-  border-bottom: 1px solid #f0f0f0;
+  padding: 14px 0;
+  border-bottom: 1px solid #f3f3f3;
 }
 
 .my-order-food-item:last-child {
   border-bottom: none;
 }
 
-.my-order-food-item > p {
-  margin: 0 0 10px;
-  color: #333;
-  font-size: 15px;
-  font-weight: 500;
-}
+/* Food Image + Details */
 
-/* Review Section */
-.order-review-section {
-  margin-top: 10px;
-}
-
-/* Write Review Button */
-.write-review-btn {
-  background: tomato;
-  color: white;
-  border: none;
-  padding: 9px 18px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 13px;
-  font-weight: 500;
-  transition: background 0.3s ease;
-}
-
-.write-review-btn:hover {
-  background: #e64b35;
-}
-
-/* Review Form */
-.food-review-form {
-  max-width: 450px;
-  margin-top: 15px;
-  padding: 18px;
-  background: #fff8f5;
-  border: 1px solid #ffe0d6;
-  border-radius: 10px;
-}
-
-.review-form-title {
-  margin: 0 0 12px;
-  color: #333;
-  font-size: 15px;
-  font-weight: 600;
-}
-
-/* Star Rating */
-.review-stars {
+.my-order-food-info {
   display: flex;
-  gap: 7px;
-  margin-bottom: 15px;
+  align-items: center;
+  gap: 18px;
 }
 
-.review-star {
-  background: transparent;
-  border: none;
-  color: #ccc;
-  font-size: 28px;
-  cursor: pointer;
-  padding: 0;
-  transition: color 0.2s ease;
+.my-order-food-image {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  background: #f7f7f7;
+  border: 1px solid #eeeeee;
+  transition: transform 0.3s ease;
 }
 
-.review-star.active {
-  color: #ffb400;
+.my-order-food-image:hover {
+  transform: scale(1.06);
 }
 
-.review-star:hover {
-  color: #ffb400;
+.my-order-food-details {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
 }
 
-/* Review Textarea */
-.food-review-form textarea {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 12px;
-  border: 1px solid #ddd;
-  border-radius: 7px;
-  resize: vertical;
-  font-family: inherit;
-  font-size: 14px;
-  outline: none;
-}
-
-.food-review-form textarea:focus {
-  border-color: tomato;
-}
-
-/* Submit Review */
-.submit-review-btn {
-  margin-top: 12px;
-  padding: 10px 18px;
-  background: tomato;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 13px;
-}
-
-.submit-review-btn:hover {
-  background: #e64b35;
-}
-
-.submit-review-btn:disabled {
-  background: #999;
-  cursor: not-allowed;
-}
-
-/* Review Messages */
-.review-message {
-  margin: 12px 0 0;
-  color: #d35400;
-  font-size: 13px;
-}
-
-.review-submitted {
-  color: #218838 !important;
-  font-size: 13px;
+.my-order-food-details p {
+  margin: 0;
+  color: #292929;
+  font-size: 16px;
   font-weight: 600;
 }
 
-.review-after-delivery {
-  color: #888 !important;
-  font-size: 12px;
-  margin-top: 8px !important;
+.my-order-food-details span {
+  color: #777777;
+  font-size: 14px;
+  font-weight: 500;
 }
 
-/* Order Footer */
+/* ==============================
+   ORDER FOOTER
+================================ */
+
 .my-order-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 15px;
   flex-wrap: wrap;
-  border-top: 1px solid #eee;
-  padding-top: 15px;
+  padding: 18px 0;
+  margin-top: 5px;
+  border-top: 1px solid #eeeeee;
 }
 
 .my-order-footer p {
   margin: 0;
-  color: #333;
-}
-
-/* Remove Order Button */
-.remove-order-btn {
-  margin-top: 15px;
-  background: #e74c3c;
-  color: white;
-  border: none;
-  padding: 10px 18px;
-  border-radius: 5px;
-  cursor: pointer;
+  color: #666666;
   font-size: 14px;
-  transition: background 0.3s ease;
 }
 
-.remove-order-btn:hover {
-  background: #c0392b;
+.my-order-footer strong {
+  color: #292929;
 }
 
-.remove-order-btn:disabled {
-  background: #999;
-  cursor: not-allowed;
+.my-order-footer p:first-child {
+  color: tomato;
+  font-size: 18px;
+  font-weight: 700;
 }
 
-/* View Details Button */
+/* ==============================
+   VIEW DETAILS BUTTON
+================================ */
+
 .view-details-btn {
-  margin-top: 15px;
-  padding: 10px 20px;
+  border: none;
+  outline: none;
   background: tomato;
   color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
+  padding: 12px 24px;
+  border-radius: 8px;
   font-size: 14px;
-  transition: background 0.3s ease;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .view-details-btn:hover {
-  background: #e64b35;
+  background: #e4482d;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(255, 99, 71, 0.25);
 }
 
-/* Loading and Error Messages */
+.view-details-btn:active {
+  transform: scale(0.97);
+}
+
+/* ==============================
+   LOADING / EMPTY / ERROR
+================================ */
+
 .my-orders-message {
   text-align: center;
-  margin: 50px auto;
-  color: #666;
+  color: #777777;
+  font-size: 17px;
+  font-weight: 500;
+  margin: 65px auto;
+  line-height: 1.6;
 }
 
-/* Responsive Design */
-@media (max-width: 600px) {
+/* Retry Button */
+.my-orders .remove-order-btn {
+  display: block;
+  margin: 15px auto;
+  padding: 11px 25px;
+  border: none;
+  border-radius: 8px;
+  background: tomato;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.my-orders .remove-order-btn:hover {
+  background: #e4482d;
+}
+
+/* ==============================
+   RESPONSIVE TABLET
+================================ */
+
+@media (max-width: 768px) {
   .my-orders {
-    padding: 15px;
+    width: 92%;
+    margin: 35px auto 60px;
+  }
+
+  .my-orders > h1 {
+    font-size: 28px;
   }
 
   .my-order-card {
-    padding: 18px;
+    padding: 20px;
   }
 
-  .my-order-footer {
-    flex-direction: column;
-    align-items: flex-start;
+  .my-order-food-image {
+    width: 76px;
+    height: 76px;
+  }
+
+  .my-order-food-info {
+    gap: 14px;
+  }
+}
+
+/* ==============================
+   RESPONSIVE MOBILE
+================================ */
+
+@media (max-width: 480px) {
+  .my-orders {
+    width: 94%;
+    margin: 25px auto 45px;
+  }
+
+  .my-orders > h1 {
+    font-size: 25px;
+    margin-bottom: 22px;
+  }
+
+  .my-order-card {
+    padding: 16px;
+    border-radius: 12px;
   }
 
   .my-order-header {
-    flex-direction: column;
     align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
   }
 
-  .remove-order-btn {
+  .my-order-header p {
+    font-size: 11px;
+  }
+
+  .order-status {
+    font-size: 11px;
+    padding: 7px 12px;
+  }
+
+  .my-order-food-image {
+    width: 68px;
+    height: 68px;
+    border-radius: 9px;
+  }
+
+  .my-order-food-info {
+    gap: 12px;
+  }
+
+  .my-order-food-details p {
+    font-size: 14px;
+  }
+
+  .my-order-food-details span {
+    font-size: 13px;
+  }
+
+  .my-order-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .my-order-footer p {
+    font-size: 13px;
+  }
+
+  .my-order-footer p:first-child {
+    font-size: 17px;
+  }
+
+  .view-details-btn {
     width: 100%;
+    padding: 12px;
+    margin-top: 5px;
   }
 
-  .food-review-form {
-    max-width: 100%;
+  .my-orders-message {
+    font-size: 15px;
+    padding: 0 12px;
   }
 }
