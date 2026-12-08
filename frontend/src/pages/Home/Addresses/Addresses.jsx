@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import "./Addresses.css";
 
-const API_URL = "http://localhost:4000/api/user";
+const API_URL = "https://food-delivery-backend-a263.onrender.com/api/user";
 
 const Addresses = () => {
     const [addresses, setAddresses] = useState([]);

@@ -31,7 +31,7 @@
 
 //         try {
 //             const response = await fetch(
-//                 "http://localhost:4000/api/user/profile",
+//                 "https://food-delivery-backend-a263.onrender.com/api/user/profile",
 //                 {
 //                     method: "GET",
 //                     headers: {
@@ -369,7 +369,7 @@ const Navbar = ({ setShowLogin }) => {
 
         try {
             const response = await fetch(
-                "http://localhost:4000/api/user/profile",
+                "https://food-delivery-backend-a263.onrender.com/api/user/profile",
                 {
                     method: "GET",
                     headers: { Authorization: token }

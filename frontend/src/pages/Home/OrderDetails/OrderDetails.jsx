@@ -21,7 +21,7 @@ const OrderDetails = () => {
         }
 
         const response = await fetch(
-          `http://localhost:4000/api/order/details/${orderId}`,
+          `https://food-delivery-backend-a263.onrender.com/api/order/details/${orderId}`,
           {
             method: "GET",
             headers: {

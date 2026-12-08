@@ -22,8 +22,8 @@ const LoginPopup = ({ setShowLogin }) => {
         const isSignup = currState === "Sign Up";
 
         const url = isSignup
-            ? "http://localhost:4000/api/user/register"
-            : "http://localhost:4000/api/user/login";
+            ? "https://food-delivery-backend-a263.onrender.com/api/user/register"
+            : "https://food-delivery-backend-a263.onrender.com/api/user/login";
 
         const requestData = isSignup
             ? { name, email, password }

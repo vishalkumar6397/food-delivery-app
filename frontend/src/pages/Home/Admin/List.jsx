@@ -15,7 +15,7 @@ const List = () => {
             setError("");
 
             const response = await fetch(
-                "http://localhost:4000/api/food/list"
+                "https://food-delivery-backend-a263.onrender.com/api/food/list"
             );
 
             const result = await response.json();
@@ -46,7 +46,7 @@ const List = () => {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                "http://localhost:4000/api/food/remove",
+                "https://food-delivery-backend-a263.onrender.com/api/food/remove",
                 {
                     method: "POST",
                     headers: {
@@ -111,7 +111,7 @@ const List = () => {
                         {foods.map((food) => (
                             <div className="food-list-row" key={food._id}>
                                 <img
-                                    src={`http://localhost:4000/images/${food.image}`}
+                                    src={`https://food-delivery-backend-a263.onrender.com/images/${food.image}`}
                                     alt={food.name}
                                 />
 

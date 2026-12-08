@@ -24,13 +24,13 @@
 //       }
 
 //       const [ordersResponse, foodResponse] = await Promise.all([
-//         fetch("http://localhost:4000/api/order/list", {
+//         fetch("https://food-delivery-backend-a263.onrender.com/api/order/list", {
 //           headers: {
 //             Authorization: token
 //           }
 //         }),
 
-//         fetch("http://localhost:4000/api/food/list")
+//         fetch("https://food-delivery-backend-a263.onrender.com/api/food/list")
 //       ]);
 
 //       if (!ordersResponse.ok || !foodResponse.ok) {
@@ -150,10 +150,10 @@ const Admin = () => {
       }
 
       const [ordersResponse, foodResponse] = await Promise.all([
-        fetch("http://localhost:4000/api/order/list", {
+        fetch("https://food-delivery-backend-a263.onrender.com/api/order/list", {
           headers: { Authorization: token }
         }),
-        fetch("http://localhost:4000/api/food/list")
+        fetch("https://food-delivery-backend-a263.onrender.com/api/food/list")
       ]);
 
       if (!ordersResponse.ok || !foodResponse.ok) {

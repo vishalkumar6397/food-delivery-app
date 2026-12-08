@@ -1,7 +1,7 @@
 // import React, { useEffect, useState } from 'react'
 // import './Orders.css'
 
-// const API_URL = 'http://localhost:4000/api/order'
+// const API_URL = 'https://food-delivery-backend-a263.onrender.com/api/order'
 
 // const Orders = () => {
 //   const [orders, setOrders] = useState([])
@@ -202,7 +202,7 @@
 import React, { useEffect, useState } from 'react'
 import './Orders.css'
 
-const API_URL = 'http://localhost:4000/api/order'
+const API_URL = 'https://food-delivery-backend-a263.onrender.com/api/order'
 
 const Orders = () => {
   const [orders, setOrders] = useState([])

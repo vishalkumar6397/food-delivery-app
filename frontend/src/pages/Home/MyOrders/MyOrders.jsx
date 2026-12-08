@@ -24,7 +24,7 @@ const MyOrders = () => {
       }
 
       const response = await fetch(
-        "http://localhost:4000/api/order/my-orders",
+        "https://food-delivery-backend-a263.onrender.com/api/order/my-orders",
         {
           method: "GET",
           headers: {
@@ -182,7 +182,7 @@ export default MyOrders;
 //             }
 
 //             const response = await fetch(
-//                 "http://localhost:4000/api/order/my-orders",
+//                 "https://food-delivery-backend-a263.onrender.com/api/order/my-orders",
 //                 {
 //                     method: "GET",
 //                     headers: {
@@ -245,7 +245,7 @@ export default MyOrders;
 //             setReviewMessage("");
 
 //             const response = await fetch(
-//                 "http://localhost:4000/api/review/add",
+//                 "https://food-delivery-backend-a263.onrender.com/api/review/add",
 //                 {
 //                     method: "POST",
 //                     headers: {

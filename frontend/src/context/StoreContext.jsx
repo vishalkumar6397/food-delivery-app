@@ -43,7 +43,7 @@
 //                 setError("");
 
 //                 const response = await fetch(
-//                     "http://localhost:4000/api/food/list"
+//                     "https://food-delivery-backend-a263.onrender.com/api/food/list"
 //                 );
 
 //                 if (!response.ok) {
@@ -56,7 +56,7 @@
 
 //                     const databaseFoodList = data.data.map((item) => ({
 //                         ...item,
-//                         image: `http://localhost:4000/images/${item.image}`
+//                         image: `https://food-delivery-backend-a263.onrender.com/images/${item.image}`
 //                     }));
 
 //                     // Combine local food items with MongoDB food items
@@ -169,7 +169,7 @@ import { createContext, useEffect, useState } from "react";
 
 export const StoreContext = createContext(null);
 
-const API_URL = "http://localhost:4000";
+const API_URL = "https://food-delivery-backend-a263.onrender.com";
 
 const StoreContextProvider = (props) => {
 

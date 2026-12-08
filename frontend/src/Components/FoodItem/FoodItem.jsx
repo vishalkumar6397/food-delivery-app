@@ -23,7 +23,7 @@ const FoodItem = ({ id, name, price, description, image }) => {
     const fetchReviews = useCallback(async () => {
         try {
             const response = await fetch(
-                `http://localhost:4000/api/review/${id}`
+                `https://food-delivery-backend-a263.onrender.com/api/review/${id}`
             );
 
             const data = await response.json();
@@ -68,7 +68,7 @@ const FoodItem = ({ id, name, price, description, image }) => {
             setMessage('');
 
             const response = await fetch(
-                "http://localhost:4000/api/review/add",
+                "https://food-delivery-backend-a263.onrender.com/api/review/add",
                 {
                     method: "POST",
                     headers: {

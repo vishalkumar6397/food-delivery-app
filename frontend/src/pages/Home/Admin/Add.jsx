@@ -74,7 +74,7 @@ const Add = () => {
             data.append("image", image);
 
             const response = await fetch(
-                "http://localhost:4000/api/food/add",
+                "https://food-delivery-backend-a263.onrender.com/api/food/add",
                 {
                     method: "POST",
                     headers: {

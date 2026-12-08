@@ -2,8 +2,8 @@
 import React, { useEffect, useState } from "react";
 import "./Profile.css";
 
-const API_URL = "http://localhost:4000/api/user";
-const IMAGE_URL = "http://localhost:4000/images";
+const API_URL = "https://food-delivery-backend-a263.onrender.com/api/user";
+const IMAGE_URL = "https://food-delivery-backend-a263.onrender.com/images";
 
 const emptyAddress = {
     label: "Home",

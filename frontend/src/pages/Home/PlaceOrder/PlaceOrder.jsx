@@ -103,7 +103,7 @@ const PlaceOrder = () => {
 
       if (paymentMethod === "COD") {
         const response = await fetch(
-          "http://localhost:4000/api/order/place",
+          "https://food-delivery-backend-a263.onrender.com/api/order/place",
           {
             method: "POST",
             headers: {
@@ -148,7 +148,7 @@ const PlaceOrder = () => {
 
       // Create Razorpay order on backend
       const response = await fetch(
-        "http://localhost:4000/api/order/create-razorpay-order",
+        "https://food-delivery-backend-a263.onrender.com/api/order/create-razorpay-order",
         {
           method: "POST",
           headers: {
@@ -193,7 +193,7 @@ const PlaceOrder = () => {
         handler: async function (paymentResponse) {
           try {
             const verifyResponse = await fetch(
-              "http://localhost:4000/api/order/verify-razorpay-payment",
+              "https://food-delivery-backend-a263.onrender.com/api/order/verify-razorpay-payment",
               {
                 method: "POST",
                 headers: {
