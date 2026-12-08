@@ -108,7 +108,10 @@
 
 /* Default Badge */
 
-.default-address {
+
+/* Default Badge - Only inside Addresses page card */
+
+.address-card .default-address {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -123,6 +126,7 @@
     letter-spacing: 0.5px;
     text-transform: uppercase;
 }
+
 
 /* Address Details */
 
