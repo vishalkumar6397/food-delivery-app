@@ -1,0 +1,227 @@
+.admin-orders {
+    width: 90%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding-bottom: 40px;
+}
+
+/* Orders Header */
+.orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.orders-header h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #262626;
+    margin-bottom: 8px;
+}
+
+.orders-header p {
+    color: #777;
+    font-size: 15px;
+}
+
+.orders-header button {
+    background: tomato;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.orders-header button:hover {
+    background: #e0442d;
+}
+
+.orders-header button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Order Card */
+.admin-order-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    padding: 28px;
+    margin-bottom: 22px;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.admin-order-card:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+    transform: translateY(-2px);
+}
+
+/* Order Header */
+.order-top {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-top h3 {
+    font-size: 15px;
+    color: #333;
+    margin: 0;
+    word-break: break-all;
+}
+
+.order-top span {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #fff1e9;
+    color: tomato;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Customer and Items */
+.order-customer h4,
+.order-items h4 {
+    font-size: 17px;
+    margin-bottom: 15px;
+    color: #262626;
+}
+
+.order-customer p,
+.order-items p,
+.order-payment p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.order-customer strong,
+.order-payment strong {
+    color: #444;
+}
+
+/* Payment Details */
+.order-payment {
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* Status Control */
+.order-status-control {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.order-status-control label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.order-status-control select {
+    width: 100%;
+    max-width: 400px;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: #fff;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+.order-status-control select:focus {
+    border-color: tomato;
+}
+
+.order-status-control select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.order-status-control small {
+    color: #777;
+}
+
+/* Error and Empty State */
+.order-error {
+    color: #d93025;
+    background: #fff0ef;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.no-orders,
+.orders-loading {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+    font-size: 16px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .admin-orders {
+        width: 94%;
+    }
+
+    .admin-order-card {
+        gap: 20px;
+        padding: 22px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .admin-orders {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .orders-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .orders-header h2 {
+        font-size: 23px;
+    }
+
+    .orders-header button {
+        width: 100%;
+    }
+
+    .admin-order-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 22px;
+    }
+
+    .order-top {
+        flex-direction: column;
+    }
+
+    .order-status-control select {
+        max-width: 100%;
+    }
+}

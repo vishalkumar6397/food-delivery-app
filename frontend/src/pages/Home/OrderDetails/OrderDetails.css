@@ -1,0 +1,138 @@
+
+.order-details {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+}
+
+.order-details h1 {
+  margin-bottom: 25px;
+}
+
+.order-details-card {
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 25px;
+  background: #fff;
+}
+
+.order-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.order-details-status {
+  background: #fff2e8;
+  color: tomato;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.order-details-card p {
+  margin: 10px 0;
+  color: #555;
+  word-break: break-word;
+}
+
+.order-details-card h3 {
+  margin: 20px 0 15px;
+}
+
+.order-details-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.order-details-item p {
+  margin: 5px 0;
+}
+
+.order-details-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.order-details-back-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: tomato;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.order-details-back-btn:hover {
+  background: #e64b35;
+}
+
+.order-details-message {
+  text-align: center;
+  margin: 50px auto;
+}
+
+.order-details-message button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .order-details {
+    width: 95%;
+    margin: 30px auto;
+  }
+
+  .order-details-card {
+    padding: 15px;
+  }
+
+  .order-details-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Payment Information */
+
+.order-payment-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.payment-status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 5px;
+    background: #fff3e8;
+    color: #e67e22;
+}
+
+.payment-status.paid {
+    background: #e6f7ed;
+    color: #168747;
+}
+
+.payment-status.pending {
+    background: #fff3e0;
+    color: #e68a00;
+}
+
+.payment-status.failed {
+    background: #ffe8e8;
+    color: #d93025;
+}

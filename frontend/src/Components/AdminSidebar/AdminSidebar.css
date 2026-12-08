@@ -1,0 +1,95 @@
+/* ===== Tomato Admin Sidebar ===== */
+.admin-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 230px;
+    min-width: 230px;
+    min-height: 650px;
+    padding: 25px 15px;
+    background: #20232f;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Sidebar Links */
+
+.admin-sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 16px;
+    text-decoration: none;
+    color: #d6d8e0;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.admin-sidebar-link:hover {
+    background: #343846;
+    color: #ffffff;
+    transform: translateX(3px);
+}
+
+.admin-sidebar-link span {
+    width: 25px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.admin-sidebar-link p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Active Link */
+
+.admin-sidebar-link.active {
+    background: #ff4c24;
+    border-color: #ff4c24;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(255, 76, 36, 0.25);
+}
+
+.admin-sidebar-link.active:hover {
+    background: #ed3e1c;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .admin-sidebar {
+        width: 190px;
+        min-width: 190px;
+        padding: 20px 10px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .admin-sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 12px;
+        gap: 8px;
+        border-radius: 10px;
+    }
+
+    .admin-sidebar-link {
+        flex: 1;
+        min-width: 120px;
+        justify-content: center;
+        padding: 12px 8px;
+    }
+
+    .admin-sidebar-link p {
+        font-size: 13px;
+    }
+}

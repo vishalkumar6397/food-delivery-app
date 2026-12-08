@@ -1,0 +1,101 @@
+
+.add-food-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 650px;
+    margin-top: 30px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.add-food-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.add-food-form label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.add-food-form input,
+.add-food-form textarea,
+.add-food-form select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dddddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.add-food-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.add-food-form input:focus,
+.add-food-form textarea:focus,
+.add-food-form select:focus {
+    border-color: tomato;
+}
+
+.add-food-form input[type="file"] {
+    cursor: pointer;
+    background: #fafafa;
+}
+
+.selected-image {
+    font-size: 13px;
+    color: #555555;
+    margin: 0;
+}
+
+.add-food-message {
+    margin: 0;
+    font-size: 14px;
+    color: #e04444;
+    font-weight: 500;
+}
+
+.add-food-form button {
+    width: 160px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    background: tomato;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-food-form button:hover {
+    background: #e0442e;
+}
+
+.add-food-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .add-food-form {
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .add-food-form button {
+        width: 100%;
+    }
+}

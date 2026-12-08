@@ -1,0 +1,616 @@
+.profile {
+    width: 90%;
+    max-width: 1000px;
+    min-height: 400px;
+    margin: 50px auto 80px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+/* Profile Card */
+.profile-container {
+    width: 100%;
+    max-width: 640px;
+    margin: auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+/* Main Heading */
+.profile-container > h2 {
+    text-align: center;
+    color: tomato;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 30px;
+}
+
+/* Forms */
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Input Fields */
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.profile-field label {
+    color: #333333;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.profile-field input,
+.profile-field textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #333333;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus {
+    border-color: tomato;
+    box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.12);
+}
+
+/* Read-only Email */
+.profile-field input[readonly] {
+    background: #f5f5f5;
+    color: #777777;
+    cursor: not-allowed;
+}
+
+/* Address Textarea */
+.profile-field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Placeholder */
+.profile-field input::placeholder,
+.profile-field textarea::placeholder {
+    color: #999999;
+}
+
+/* Buttons */
+.profile-save-button {
+    width: 100%;
+    padding: 14px 20px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    background: tomato;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.profile-save-button:hover:not(:disabled) {
+    background: #e94f38;
+    transform: translateY(-1px);
+}
+
+.profile-save-button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Change Email Section */
+.profile-email-section {
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid #eeeeee;
+}
+
+.profile-email-section h3 {
+    margin: 0 0 22px;
+    color: #333333;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.profile-email-section .profile-form {
+    gap: 20px;
+}
+
+/* OTP Form */
+.profile-otp-form {
+    margin-top: 25px;
+    padding: 22px;
+    background: #fff8f6;
+    border: 1px solid #ffe0d9;
+    border-radius: 10px;
+}
+
+/* Success Message */
+.profile-success-message {
+    margin: 15px 0 0;
+    padding: 12px 15px;
+    border-radius: 7px;
+    background: #eaf7ed;
+    color: #218838;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Error Message */
+.profile-error-message {
+    margin: 15px 0 0;
+    padding: 12px 15px;
+    border-radius: 7px;
+    background: #fff0f0;
+    color: #d32f2f;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.profile-error {
+    text-align: center;
+    color: tomato;
+}
+
+/* Profile Picture */
+.profile-picture-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.profile-picture {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #fff0ed;
+    border: 3px solid tomato;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-picture span {
+    font-size: 42px;
+    font-weight: 600;
+    color: tomato;
+}
+
+.profile-image-button {
+    background: #fff0ed;
+    color: tomato;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.profile-image-button:hover {
+    background: tomato;
+    color: white;
+}
+
+.profile-picture-section small {
+    color: #888;
+    font-size: 12px;
+}
+
+.profile-image-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.profile-remove-button {
+    background: #fff0ed;
+    color: #e04435;
+    border: 1px solid #e04435;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.profile-remove-button:hover {
+    background: #e04435;
+    color: white;
+}
+
+.profile-remove-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   SAVED ADDRESSES
+===================================== */
+
+.saved-address-section {
+    width: 100%;
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid #e8e8e8;
+}
+
+.saved-address-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.saved-address-heading h3,
+.address-form-container h3 {
+    margin: 0 0 7px;
+    color: #262626;
+    font-size: 22px;
+}
+
+.saved-address-heading p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Add Address Button */
+.add-address-button {
+    border: none;
+    border-radius: 6px;
+    background: tomato;
+    color: white;
+    padding: 11px 17px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-address-button:hover {
+    background: #e64b32;
+}
+
+.add-address-button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+/* Address List */
+.saved-address-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* Address Card */
+.saved-address-card {
+    padding: 20px;
+    border: 1px solid #e4e4e4;
+    border-radius: 10px;
+    background: #fff;
+    transition: 0.2s;
+    min-width: 0;
+}
+
+.saved-address-card:hover {
+    border-color: tomato;
+}
+
+.saved-address-card.default-address {
+    border-color: tomato;
+    background: #fffaf8;
+}
+
+/* Card Header */
+.saved-address-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.address-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.address-label-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff0eb;
+    color: tomato;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+/* Default Badge */
+.default-address-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #ffe6df;
+    color: #d94a30;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Address Details */
+.saved-address-card h4 {
+    margin: 0 0 8px;
+    color: #333;
+    font-size: 16px;
+}
+
+.saved-address-text {
+    margin: 5px 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.saved-address-phone {
+    margin: 12px 0 0;
+    color: #444;
+    font-size: 13px;
+}
+
+/* Address Actions */
+.saved-address-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #eee;
+}
+
+.saved-address-actions button {
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.address-default-button {
+    color: #23864b;
+}
+
+.address-edit-button {
+    color: #3478c5;
+}
+
+.address-delete-button {
+    color: #d94343;
+}
+
+.saved-address-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Empty Address */
+.address-empty-message {
+    padding: 28px 15px;
+    border: 1px dashed #ddd;
+    border-radius: 9px;
+    text-align: center;
+    color: #777;
+}
+
+.address-empty-message h4 {
+    margin: 0 0 8px;
+    color: #333;
+}
+
+.address-empty-message p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Address Form */
+.address-form-container {
+    margin-top: 25px;
+    padding: 22px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    background: #fafafa;
+}
+
+.address-form-container h3 {
+    margin-bottom: 20px;
+}
+
+.saved-address-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.saved-address-form .profile-field {
+    margin: 0;
+    min-width: 0;
+}
+
+.saved-address-form input,
+.saved-address-form select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.saved-address-form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+    font-family: inherit;
+}
+
+.saved-address-form input:focus,
+.saved-address-form select:focus {
+    border-color: tomato;
+    box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.1);
+}
+
+/* Form Actions */
+.address-form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.address-form-actions .profile-save-button {
+    width: auto;
+    margin: 0;
+}
+
+.address-cancel-button {
+    padding: 12px 22px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+    color: #444;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.address-cancel-button:hover {
+    background: #eee;
+}
+
+/* Address Limit */
+.address-limit-note {
+    margin-top: 16px;
+    color: #888;
+    font-size: 12px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 650px) {
+    .saved-address-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .saved-address-list {
+        grid-template-columns: 1fr;
+    }
+
+    .saved-address-form {
+        grid-template-columns: 1fr;
+    }
+
+    .address-form-container {
+        padding: 16px;
+    }
+
+    .address-form-actions {
+        flex-direction: column;
+    }
+
+    .address-form-actions .profile-save-button,
+    .address-cancel-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .profile {
+        width: 95%;
+        margin: 25px auto 50px;
+        padding: 8px;
+    }
+
+    .profile-container {
+        padding: 25px 20px;
+    }
+
+    .profile-container > h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .profile-email-section {
+        margin-top: 28px;
+        padding-top: 22px;
+    }
+
+    .profile-email-section h3 {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+
+    .profile-form {
+        gap: 18px;
+    }
+
+    .profile-field input,
+    .profile-field textarea {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .profile-otp-form {
+        padding: 16px;
+        margin-top: 20px;
+    }
+
+    .profile-save-button {
+        padding: 13px 16px;
+        font-size: 15px;
+    }
+}

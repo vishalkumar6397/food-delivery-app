@@ -1,0 +1,238 @@
+
+/* =====================================
+   TOMATO - SAVED ADDRESSES THEME
+===================================== */
+
+.addresses-page {
+    width: 90%;
+    max-width: 1150px;
+    min-height: 420px;
+    margin: 55px auto 80px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.addresses-container {
+    width: 100%;
+}
+
+/* Heading */
+
+.addresses-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #f1e4df;
+}
+
+.addresses-heading h2 {
+    color: #292323;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+    margin: 0 0 9px;
+}
+
+.addresses-heading p {
+    color: #898080;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Address Grid */
+
+.addresses-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Address Card */
+
+.address-card {
+    position: relative;
+    padding: 26px;
+    background: linear-gradient(145deg, #ffffff, #fffaf8);
+    border: 1px solid #f0e5e1;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(65, 35, 25, 0.045);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Top Accent Line */
+
+.address-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, tomato, #ff987f);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.address-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffb6a7;
+    box-shadow: 0 14px 30px rgba(238, 75, 53, 0.10);
+}
+
+.address-card:hover::before {
+    opacity: 1;
+}
+
+/* Card Header */
+
+.address-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #f2e9e6;
+}
+
+.address-card-header h3 {
+    color: #302626;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+/* Default Badge */
+
+.default-address {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 7px 14px;
+    border-radius: 30px;
+    background: #fff0eb;
+    border: 1px solid #ffd8cd;
+    color: #ed5038;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Address Details */
+
+.address-card p {
+    color: #766d69;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 7px 0;
+    overflow-wrap: anywhere;
+}
+
+.address-card p strong {
+    color: #342c29;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Loading */
+
+.address-status {
+    padding: 55px 20px;
+    text-align: center;
+    color: #81736e;
+    font-size: 15px;
+}
+
+/* Error */
+
+.address-error {
+    padding: 18px;
+    border-radius: 12px;
+    background: #fff0ee;
+    color: #d93627;
+    border: 1px solid #ffd4ce;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Empty State */
+
+.empty-addresses {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    padding: 35px 20px;
+    background: #fffaf8;
+    border: 1px dashed #edc8bd;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.empty-addresses h3 {
+    color: #302626;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.empty-addresses p {
+    color: #8c7d77;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .addresses-page {
+        width: 92%;
+        margin-top: 40px;
+    }
+
+    .addresses-grid {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .addresses-page {
+        width: 92%;
+        margin: 30px auto 55px;
+    }
+
+    .addresses-heading h2 {
+        font-size: 24px;
+    }
+
+    .addresses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .address-card {
+        padding: 20px;
+    }
+
+    .address-card-header h3 {
+        font-size: 17px;
+    }
+
+    .empty-addresses {
+        min-height: 220px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .address-card,
+    .address-card::before {
+        transition: none;
+    }
+}

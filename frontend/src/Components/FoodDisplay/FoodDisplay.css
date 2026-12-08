@@ -1,0 +1,45 @@
+.food-display {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.food-display h2 {
+    font-size: max(2vw, 24px);
+    font-weight: 600;
+    color: #262626;
+}
+
+.food-display-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 30px;
+    column-gap: 30px;
+    row-gap: 50px;
+}
+
+/* Tablet */
+@media (max-width: 1050px) {
+    .food-display-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 25px;
+        row-gap: 40px;
+    }
+}
+
+/* Small tablet */
+@media (max-width: 750px) {
+    .food-display-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 20px;
+        row-gap: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .food-display-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 12px;
+        row-gap: 25px;
+    }
+}
