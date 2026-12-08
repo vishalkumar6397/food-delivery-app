@@ -6,9 +6,12 @@
   "author": "",
   "type": "module",
   "main": "server.js",
-  "scripts": {
-    "server": "nodemon server.js"
-  },
+ 
+"scripts": {
+  "server": "nodemon server.js",
+  "start": "node server.js"
+}
+,
   "dependencies": {
     "bcrypt": "^6.0.0",
     "body-parser": "^2.3.0",
